@@ -1,0 +1,426 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #333;
+}
+
+
+/* ENCABEZADO */
+
+.encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 35px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #BD081C;
+    cursor: pointer;
+}
+
+.logo span {
+    background: #BD081C;
+    color: white;
+    border-radius: 50%;
+    padding: 5px 10px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #BD081C;
+}
+
+.botones-header {
+    display: flex;
+    gap: 10px;
+}
+
+
+/* BOTONES */
+
+button {
+    cursor: pointer;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.btn-rojo {
+    background: #BD081C;
+    color: white;
+}
+
+.btn-rojo:hover {
+    background: #8f0011;
+}
+
+.btn-gris {
+    background: #efefef;
+    color: #333;
+}
+
+.btn-blanco {
+    background: white;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.grande {
+    padding: 16px 25px;
+    margin: 10px 5px;
+}
+
+
+/* PRINCIPAL */
+
+.principal {
+    min-height: 450px;
+    background: #f7eeee;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 45px;
+    gap: 30px;
+}
+
+.contenido {
+    max-width: 500px;
+}
+
+.contenido h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.contenido h1 span {
+    color: #BD081C;
+}
+
+.contenido p {
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.decoracion {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.decoracion img {
+    width: 130px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.decoracion img:nth-child(2) {
+    height: 300px;
+}
+
+
+/* BUSCADOR */
+
+.busqueda {
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+.busqueda h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.buscador {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.buscador input {
+    flex: 1;
+    border: none;
+    background: #efefef;
+    border-radius: 25px;
+    padding: 15px;
+    outline: none;
+}
+
+.limpiar {
+    background: #eee;
+}
+
+
+/* GALERIA */
+
+.galeria {
+    columns: 4;
+    column-gap: 18px;
+    padding: 25px;
+}
+
+.tarjeta {
+    break-inside: avoid;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.tarjeta img {
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.tarjeta img:hover {
+    transform: scale(1.03);
+}
+
+.tarjeta p {
+    font-weight: bold;
+    padding: 10px;
+}
+
+
+/* INFORMACION */
+
+.informacion {
+    text-align: center;
+    background: #faf0f0;
+    padding: 60px 20px;
+}
+
+.informacion h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.informacion > p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+.informacion-cajas {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.informacion-cajas div {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 220px;
+}
+
+.informacion-cajas h3 {
+    color: #BD081C;
+    margin-bottom: 12px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    color: #ff5263;
+    margin-bottom: 15px;
+}
+
+.enlaces {
+    margin: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.enlaces a {
+    color: white;
+    text-decoration: none;
+}
+
+.enlaces a:hover {
+    color: #ff5263;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #ccc;
+}
+
+
+/* VENTANAS */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 100;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.modal-contenido {
+    position: relative;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 420px;
+    max-height: 90vh;
+    overflow-y: auto;
+    text-align: center;
+}
+
+.modal-contenido h2 {
+    margin-bottom: 15px;
+}
+
+.modal-contenido input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.modal-contenido form button {
+    width: 100%;
+    margin-top: 12px;
+}
+
+.cerrar {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    background: #eee;
+    padding: 8px 13px;
+    font-size: 20px;
+}
+
+.btn-facebook,
+.btn-google {
+    width: 100%;
+    margin-top: 12px;
+    background: #eee;
+}
+
+.btn-facebook {
+    background: #4267B2;
+    color: white;
+}
+
+.nota {
+    font-size: 12px;
+    color: #777;
+    margin-top: 15px;
+}
+
+#imagenGrande {
+    width: 100%;
+    max-height: 65vh;
+    object-fit: contain;
+    margin-top: 20px;
+}
+
+
+/* CELULARES Y TABLETS */
+
+@media (max-width: 900px) {
+
+    .galeria {
+        columns: 3;
+    }
+
+    .principal {
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .encabezado {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .botones-header {
+        gap: 5px;
+    }
+
+    .principal {
+        padding: 30px 15px;
+    }
+
+    .contenido h1 {
+        font-size: 32px;
+    }
+
+    .decoracion img {
+        width: 90px;
+        height: 170px;
+    }
+
+    .galeria {
+        columns: 2;
+        padding: 12px;
+    }
+
+    .buscador {
+        flex-wrap: wrap;
+    }
+
+    .buscador input {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+}

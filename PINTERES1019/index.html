@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pinterest - Encuentra ideas</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado">
+
+        <div class="logo" onclick="inicio()">
+            <span>P</span>
+            Pinterest
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#ideas">Explorar</a>
+            <a href="#informacion">Cómo funciona</a>
+        </nav>
+
+        <div class="botones-header">
+
+            <button class="btn-rojo" onclick="abrirLogin()">
+                Iniciar sesión
+            </button>
+
+            <button class="btn-gris" onclick="abrirRegistro()">
+                Registrarse
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- SECCION PRINCIPAL -->
+
+    <section class="principal" id="inicio">
+
+        <div class="contenido">
+
+            <h1>
+                Encuentra tu próxima
+                <span>gran idea</span>
+            </h1>
+
+            <p>
+                Pinterest te ayuda a encontrar ideas
+                para probar, guardar y compartir.
+            </p>
+
+            <button class="btn-rojo grande"
+                onclick="irIdeas()">
+
+                Explorar ideas
+
+            </button>
+
+            <button class="btn-blanco grande"
+                onclick="abrirRegistro()">
+
+                Crear una cuenta
+
+            </button>
+
+        </div>
+
+        <div class="decoracion">
+
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400"
+                alt="Flores">
+
+            <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=400"
+                alt="Decoración">
+
+            <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=400"
+                alt="Naturaleza">
+
+        </div>
+
+    </section>
+
+
+    <!-- BUSCADOR -->
+
+    <section class="busqueda" id="ideas">
+
+        <h2>Encuentra ideas para ti</h2>
+
+        <div class="buscador">
+
+            <input
+                type="text"
+                id="buscar"
+                placeholder="Buscar ideas, fotografías...">
+
+            <button onclick="buscarImagenes()">
+                Buscar
+            </button>
+
+            <button class="limpiar"
+                onclick="limpiarBusqueda()">
+
+                Limpiar
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALERIA DE IMAGENES -->
+
+    <main class="galeria" id="galeria">
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500"
+                alt="Flores">
+            <p>Flores y naturaleza</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=500"
+                alt="Inspiración">
+            <p>Inspiración</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=500"
+                alt="Mar">
+            <p>Playas y paisajes</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=500"
+                alt="Montañas">
+            <p>Cielo y estrellas</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=500"
+                alt="Decoración">
+            <p>Decoración</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+                alt="Viajes">
+            <p>Viajes y aventuras</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500"
+                alt="Moda">
+            <p>Moda y estilo</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500"
+                alt="Arte">
+            <p>Arte y creatividad</p>
+        </div>
+
+    </main>
+
+
+    <!-- INFORMACION -->
+
+    <section class="informacion" id="informacion">
+
+        <h2>¿Cómo funciona Pinterest?</h2>
+
+        <p>
+            Pinterest es un espacio donde puedes descubrir
+            fotografías, guardar ideas y encontrar inspiración.
+        </p>
+
+        <div class="informacion-cajas">
+
+            <div>
+                <h3>Descubre</h3>
+                <p>Encuentra nuevas ideas y fotografías.</p>
+            </div>
+
+            <div>
+                <h3>Guarda</h3>
+                <p>Conserva tus ideas favoritas.</p>
+            </div>
+
+            <div>
+                <h3>Comparte</h3>
+                <p>Comparte tus ideas con otras personas.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIE DE PAGINA -->
+
+    <footer>
+
+        <h2>Pinterest</h2>
+
+        <p>Encuentra inspiración todos los días.</p>
+
+        <div class="enlaces">
+
+            <a href="#inicio">Inicio</a>
+
+            <a href="#ideas">Explorar</a>
+
+            <a href="#informacion">Información</a>
+
+            <a href="#" onclick="mostrarAyuda(event)">Ayuda</a>
+
+        </div>
+
+        <p class="copyright">
+            Proyecto educativo - Recreación Pinterest 2019
+        </p>
+
+    </footer>
+
+
+    <!-- VENTANA DE REGISTRO -->
+
+    <div class="modal" id="registro">
+
+        <div class="modal-contenido">
+
+            <button class="cerrar" onclick="cerrarVentanas()">×</button>
+
+            <h2>Bienvenido a Pinterest</h2>
+
+            <p>Encuentra ideas para probar.</p>
+
+            <form id="formRegistro">
+
+                <input type="email"
+                    placeholder="Correo electrónico"
+                    required>
+
+                <input type="password"
+                    placeholder="Crear contraseña"
+                    minlength="6"
+                    required>
+
+                <input type="number"
+                    placeholder="Edad"
+                    min="13"
+                    max="120"
+                    required>
+
+                <button type="submit" class="btn-rojo">
+                    Continuar
+                </button>
+
+            </form>
+
+            <button class="btn-facebook" onclick="demostracion('Facebook')">
+                Continuar con Facebook
+            </button>
+
+            <button class="btn-google" onclick="demostracion('Google')">
+                Continuar con Google
+            </button>
+
+            <p class="nota">
+                Esta es una demostración educativa.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- VENTANA DE INICIO DE SESION -->
+
+    <div class="modal" id="login">
+
+        <div class="modal-contenido">
+
+            <button class="cerrar" onclick="cerrarVentanas()">×</button>
+
+            <h2>Iniciar sesión</h2>
+
+            <form id="formLogin">
+
+                <input type="email"
+                    placeholder="Correo electrónico"
+                    required>
+
+                <input type="password"
+                    placeholder="Contraseña"
+                    required>
+
+                <button type="submit" class="btn-rojo">
+                    Iniciar sesión
+                </button>
+
+            </form>
+
+            <p class="nota">
+                Acceso de demostración, sin conexión a cuentas reales.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- VENTANA DE CREAR IMAGEN -->
+
+    <div class="modal" id="crear">
+
+        <div class="modal-contenido">
+
+            <button class="cerrar" onclick="cerrarVentanas()">×</button>
+
+            <h2>Agregar una imagen</h2>
+
+            <form id="formCrear">
+
+                <input type="text"
+                    id="tituloImagen"
+                    placeholder="Nombre de la imagen"
+                    required>
+
+                <input type="url"
+                    id="urlImagen"
+                    placeholder="Dirección de la imagen"
+                    required>
+
+                <button type="submit" class="btn-rojo">
+                    Agregar imagen
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- VISOR DE IMAGENES -->
+
+    <div class="modal" id="visor">
+
+        <div class="modal-contenido">
+
+            <button class="cerrar" onclick="cerrarVentanas()">×</button>
+
+            <img id="imagenGrande" src="" alt="Imagen ampliada">
+
+            <h3 id="tituloGrande"></h3>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
